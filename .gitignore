@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.pem
+*.jpg
+*.png
+*.dat
+emails*
+.env
